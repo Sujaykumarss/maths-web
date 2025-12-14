@@ -1,0 +1,4 @@
+flask
+pypdf
+openai
+python-dotenv
